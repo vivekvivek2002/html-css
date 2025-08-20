@@ -1500,9 +1500,9 @@ function minInArray(arr){
 let min=arr[0]
 for(let i=0;i<arr.length;i++){
 if(arr[i]<min){
-    min=arr[i];
+    min=arr[i];g
     }
 }
 console.log(min);
 }
-minInArray([6,5,4]);
+minInArray([6,5,6]);
