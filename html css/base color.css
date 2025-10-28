@@ -1,0 +1,18 @@
+body{
+background-image: url(https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small_2x/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg);
+
+box-sizing: border-box;
+
+}
+h1{
+    color: aqua;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: xx-large;
+    font-style: oblique;
+    
+}
+p{
+    font-style: italic;
+    color: bisque;
+}
